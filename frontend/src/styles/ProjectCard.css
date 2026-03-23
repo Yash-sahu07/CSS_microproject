@@ -1,0 +1,244 @@
+/* ============================================
+   PROJECT & PROMPT CARD STYLES
+   ============================================ */
+
+.project-card {
+  display: block;
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition-all);
+  cursor: pointer;
+  border: 2px solid transparent;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-color);
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.project-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  flex: 1;
+}
+
+.need-badge {
+  background: var(--secondary-gradient);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.project-description {
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+.project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.project-meta,
+.project-actions {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  align-items: center;
+}
+
+.members-count,
+.difficulty {
+  color: var(--text-secondary);
+}
+
+.delete-btn {
+  color: #ff4d4f !important;
+  border-color: #ff4d4f !important;
+  padding: 4px 8px !important;
+  font-size: 0.85rem !important;
+}
+
+.delete-btn:hover {
+  background-color: #fff1f0 !important;
+  color: #d32f2f !important;
+  border-color: #d32f2f !important;
+}
+
+.like-btn {
+  color: #ff4d4f;
+  border-color: #ff4d4f;
+}
+
+.like-btn:hover {
+  background: #fff1f0;
+  color: #d32f2f;
+  border-color: #d32f2f;
+}
+
+.like-btn.liked {
+  background: #ff4d4f;
+  color: white;
+  border-color: #ff4d4f;
+}
+
+.like-btn.liked:hover {
+  background: #d32f2f;
+  border-color: #d32f2f;
+}
+
+.arrow {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* ============================================
+   PROMPT CARD STYLES
+   ============================================ */
+
+.prompt-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition-all);
+  border-left: 4px solid var(--primary-color);
+  display: flex;
+  flex-direction: column;
+}
+
+.prompt-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.prompt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.prompt-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.save-btn {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.save-btn:hover {
+  transform: scale(1.2);
+}
+
+.prompt-content {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  flex: 1;
+  max-height: 100px;
+  overflow: hidden;
+}
+
+.prompt-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.prompt-stats {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.stat-btn {
+  padding: 6px 12px;
+  border: 1px solid var(--border-color);
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: var(--transition-all);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stat-btn:hover {
+  background: var(--bg-primary);
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.stat-btn.improvise-btn {
+  background: #6b46c1;
+  color: white;
+  border: 1px solid #6b46c1;
+}
+
+.stat-btn.improvise-btn:hover {
+  background: #553c9a;
+  border-color: #553c9a;
+  color: white;
+}
+
+.created-date {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+  .project-card,
+  .prompt-card {
+    padding: 1.2rem;
+  }
+
+  .project-header,
+  .prompt-header {
+    flex-direction: column;
+  }
+
+  .project-footer {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+}

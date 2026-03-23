@@ -1,0 +1,126 @@
+/* ============================================
+   PROJECTS PAGE STYLES
+   ============================================ */
+
+.projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 2rem;
+}
+
+.projects-header h1 {
+  margin: 0;
+}
+
+.projects-header p {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.projects-header > div {
+  flex: 1;
+}
+
+.projects-header .btn {
+  white-space: nowrap;
+}
+
+/* Tech Filter */
+.tech-filter {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.tech-filter h3 {
+  margin: 0 0 1rem 0;
+  font-size: 0.95rem;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.tech-tag {
+  padding: 8px 16px;
+  border: 2px solid var(--border-color);
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: var(--transition-all);
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-primary);
+  min-width: 80px;
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tech-tag:hover {
+  border-color: var(--secondary-color);
+  color: var(--secondary-color);
+  background: var(--bg-light);
+}
+
+.tech-tag.active {
+  background: var(--primary-gradient) !important;
+  color: white !important;
+  border-color: transparent !important;
+}
+
+.tech-tag.active:hover, .tech-tag.active:focus {
+  background: var(--primary-gradient) !important;
+  color: white !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* force all states to preserve active look exactly like prompt page */
+.tech-tag.active,
+.tech-tag.active:hover,
+.tech-tag.active:focus {
+  background: var(--primary-gradient) !important;
+  color: white !important;
+  border-color: transparent !important;
+  box-shadow: 0 0 0 0 rgba(0,0,0,0) !important;
+}
+
+/* Projects Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+  .projects-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .projects-header .btn {
+    width: 100%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}

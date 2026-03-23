@@ -1,0 +1,102 @@
+/* ============================================
+   PROMPTS PAGE STYLES
+   ============================================ */
+
+.prompts-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.prompts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 2rem;
+}
+
+.prompts-header h1 {
+  margin: 0;
+}
+
+.prompts-header p {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.prompts-header > div {
+  flex: 1;
+}
+
+.prompts-header .btn {
+  white-space: nowrap;
+}
+
+/* Category Filter */
+.category-filter {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.category-filter h3 {
+  margin: 0 0 1rem 0;
+  font-size: 0.95rem;
+}
+
+.category-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.category-tag {
+  padding: 8px 16px;
+  border: 2px solid var(--border-color);
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: var(--transition-all);
+  font-family: 'Poppins', sans-serif;
+}
+
+.category-tag:hover {
+  border-color: var(--secondary-color);
+  color: var(--secondary-color);
+}
+
+.category-tag.active {
+  background: var(--secondary-gradient);
+  color: white;
+  border-color: transparent;
+}
+
+/* Prompts Grid */
+.prompts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+  .prompts-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .prompts-header .btn {
+    width: 100%;
+  }
+
+  .prompts-grid {
+    grid-template-columns: 1fr;
+  }
+}

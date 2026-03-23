@@ -1,0 +1,110 @@
+/* ============================================
+   SEARCH BAR STYLES
+   ============================================ */
+
+.search-bar-container {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.search-bar {
+  width: 100%;
+  padding: 14px 18px;
+  padding-right: 45px;
+  font-size: 1rem;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  transition: var(--transition-all);
+}
+
+.search-bar:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.search-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+}
+
+/* ============================================
+   FILTER TAGS
+   ============================================ */
+
+.tech-filter,
+.category-filter {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.tech-filter h3,
+.category-filter h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.tech-tags,
+.category-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.tech-tag,
+.category-tag {
+  padding: 8px 16px;
+  border: 2px solid var(--border-color);
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: var(--transition-all);
+  font-family: 'Poppins', sans-serif;
+}
+
+.tech-tag:hover,
+.category-tag:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.tech-tag.active,
+.category-tag.active {
+  background: var(--primary-gradient);
+  color: white;
+  border-color: transparent;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+  .search-bar {
+    font-size: 0.95rem;
+  }
+
+  .tech-tags,
+  .category-tags {
+    gap: 0.5rem;
+  }
+
+  .tech-tag,
+  .category-tag {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+}
